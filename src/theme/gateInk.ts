@@ -1,0 +1,16 @@
+export const gateInk = {
+  field: '#000000',
+  mark: '#FFFFFF',
+  orange: '#FF6A00',
+  rail: '#C45A12',
+  post: '#3A2A22',
+  postCap: '#5A4034',
+  leafShut: '#8A4A18',
+  leafOpen: '#FF6A00',
+  morningSky: '#3A2208',
+  eveningSky: '#12080A',
+  duskBand: '#FF6A00',
+  dawnBand: '#FFB060',
+  ground: '#1A120E',
+  mute: '#C9A88A',
+} as const;
